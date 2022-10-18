@@ -1,1 +1,1 @@
-Welcome to the maebashi-it-design-exercise-IVc wiki!
+# 前橋工科大学 デザイン演習IVc
