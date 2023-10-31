@@ -33,14 +33,15 @@ TBA
   - 電気的な規格としてのMIDI
     - [5ピンDIN](https://www.google.com/search?sca_esv=578070544&rlz=1C1FQRR_jaJP983JP983&sxsrf=AM9HkKlYbM7z5eeMk_H3dgNIZ3h97KdCuA:1698743698267&q=5pin+din&tbm=isch&source=univ&fir=EcRAZG5AVhRo9M%252CM8xdg8_nzEls4M%252C_%253BNMINvDksx8LGkM%252CAIZ2XYM_vl1KuM%252C_%253BxNEn7cQs9DzSLM%252CcdG1H94wj7mURM%252C_%253BPyRdxOBDVBjXuM%252CzotQlervjZn4aM%252C_%253BlqYgxwkbgLk-wM%252CtSlloeQ0s3OGzM%252C_%253BxEuFVFX3_87qJM%252CBlnPuKXC11K6cM%252C_%253BT6LEkOyCuUbf9M%252Cp6N5urrXqOPNLM%252C_%253BwajIH4pLpcEnPM%252CAmWHNRAJTtfajM%252C_%253BtXjQhXxWu-2jRM%252CMPGdv4PTOogVFM%252C_%253BtpEo1dKgQo0PaM%252CIT53cyMqIftVnM%252C_&usg=AI4_-kRrbNctVG28_aSW_Ylo9LT2-CzESA&sa=X&ved=2ahUKEwiph8y1-Z-CAxXae_UHHeKYA2MQjJkEegQINxAC&biw=2070&bih=1435&dpr=1.5)
     - 全２重通信（= 一方向への通信に一本のケーブルが必要）
+      - 送信と受信が別のケーブルになる
       - コンピューターと接続する場合、現在はほぼUSB経由の接続なのでそんなに意識することはない..
   - プロトコルとしてのMIDI
-    - 
-  - メッセージの種類
-    - チャンネル
-    - ノートオン・オフ、ノートナンバー、ベロシティ
-    - コントロールチェンジ
-    - システム・エクスクルーシブ・メッセージ
+    - メッセージの種類
+      - チャンネル
+        - 一方向の接続あたり最大16チャンネル
+      - ノートオン・オフ、ノートナンバー、ベロシティ
+      - コントロールチェンジ
+      - システム・エクスクルーシブ・メッセージ
 
 #### 代替規格・OpenSoundControl / 次世代規格・MIDI2.0
 
